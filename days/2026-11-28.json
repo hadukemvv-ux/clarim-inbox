@@ -39,6 +39,55 @@
      "c": "woman: 'the bell rings monday' / cat: 'bells are for boxing.'"
     }
    ]
+  },
+  {
+   "slot": "card 28/11 reemitido (~13:15, pedido do Hadukem)",
+   "status": "emitido clicável no DM do @vinicius; nada publicado, nada gasto",
+   "arquivo": "Shoriukem/empresa-ops clarim/cards/2026-11-28-manha.json (branch agentes/bruna/card-2026-11-28, d878570)",
+   "items": [
+    {
+     "code": "C1",
+     "surface": "REPLY",
+     "reporter": "gleison",
+     "url": "https://x.com/Mantle_Official/status/2126285040611201128",
+     "pt": "Mantle lista Fluxion em primeiro na thread dos seis IPOs; reply + quote no post principal 2126284942401556573 + meme"
+    },
+    {
+     "code": "C2",
+     "surface": "REPLY",
+     "reporter": "gleison",
+     "url": "https://x.com/bottrangg/status/2126183432543965368",
+     "pt": "US$ 181M RWA AUM via xStocks e Fluxion (bottrangg 4/8)"
+    },
+    {
+     "code": "C3",
+     "surface": "REPLY",
+     "reporter": "gleison",
+     "url": "https://x.com/Fluxion_network/status/2126477270155972981",
+     "pt": "vídeo Thanksgiving da conta; reply/quote/meme para dar tração"
+    },
+    {
+     "code": "P1",
+     "surface": "POST",
+     "reporter": "origem não confirmada (post próprio da Bruna)",
+     "url": null,
+     "pt": "post de sábado"
+    },
+    {
+     "code": "P2",
+     "surface": "QUOTE",
+     "reporter": "origem não confirmada",
+     "url": "https://x.com/xStocksFi/status/2126300018349138226",
+     "pt": "quote xStocks (já usado como E1 em 27/11; cai se saiu)"
+    },
+    {
+     "code": "P3",
+     "surface": "POST",
+     "reporter": "origem não confirmada (post próprio da Bruna)",
+     "url": null,
+     "pt": "meme (cai se o de 27/11 saiu)"
+    }
+   ]
   }
  ],
  "escolhas_log": [
@@ -47,28 +96,117 @@
    "origem": "gleison",
    "slot_sugerido": "09:40",
    "escolha": null,
-   "porque": null
+   "porque": "sem escolha do Hadukem até o fecho 21:30",
+   "reporter": "gleison",
+   "surface": "QUOTE"
   },
   {
    "code": "P1",
    "origem": "bruna (rascunho R1)",
    "slot_sugerido": "10:40",
    "escolha": null,
-   "porque": null
+   "porque": "sem escolha do Hadukem até o fecho 21:30",
+   "reporter": "origem não confirmada (post próprio da Bruna)",
+   "surface": "POST"
   },
   {
    "code": "M1",
    "origem": "bruna (E4 de 27/11, se nao saiu)",
    "slot_sugerido": "11:40",
    "escolha": null,
-   "porque": null
+   "porque": "sem escolha do Hadukem até o fecho 21:30",
+   "reporter": "origem não confirmada (post próprio da Bruna)",
+   "surface": "POST"
+  },
+  {
+   "code": "C1",
+   "edicao": "card 28/11 reemitido",
+   "reporter": "gleison",
+   "surface": "REPLY",
+   "url": "https://x.com/Mantle_Official/status/2126285040611201128",
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  },
+  {
+   "code": "C2",
+   "edicao": "card 28/11 reemitido",
+   "reporter": "gleison",
+   "surface": "REPLY",
+   "url": "https://x.com/bottrangg/status/2126183432543965368",
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  },
+  {
+   "code": "C3",
+   "edicao": "card 28/11 reemitido",
+   "reporter": "gleison",
+   "surface": "REPLY",
+   "url": "https://x.com/Fluxion_network/status/2126477270155972981",
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  },
+  {
+   "code": "P1",
+   "edicao": "card 28/11 reemitido",
+   "reporter": "origem não confirmada (post próprio da Bruna)",
+   "surface": "POST",
+   "url": null,
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  },
+  {
+   "code": "P2",
+   "edicao": "card 28/11 reemitido",
+   "reporter": "origem não confirmada",
+   "surface": "QUOTE",
+   "url": "https://x.com/xStocksFi/status/2126300018349138226",
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  },
+  {
+   "code": "P3",
+   "edicao": "card 28/11 reemitido",
+   "reporter": "origem não confirmada (post próprio da Bruna)",
+   "surface": "POST",
+   "url": null,
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
   }
  ],
  "style_rules": {
   "herdadas": "ver days/2026-11-27.json (cor Fluxion, card COMUNIDADE, anti_dup_urls)"
  },
  "quality_feedback": [],
- "reporter_tips": [],
+ "reporter_tips": [
+  {
+   "reporter": "gleison",
+   "url": "https://x.com/Mantle_Official/status/2126285040611201128",
+   "surface": "REPLY",
+   "used_in": "C1",
+   "pt": "Mantle lista Fluxion em primeiro na thread dos seis IPOs; reply + quote no post principal 2126284942401556573 + meme"
+  },
+  {
+   "reporter": "gleison",
+   "url": "https://x.com/bottrangg/status/2126183432543965368",
+   "surface": "REPLY",
+   "used_in": "C2",
+   "pt": "US$ 181M RWA AUM via xStocks e Fluxion (bottrangg 4/8)"
+  },
+  {
+   "reporter": "gleison",
+   "url": "https://x.com/Fluxion_network/status/2126477270155972981",
+   "surface": "REPLY",
+   "used_in": "C3",
+   "pt": "vídeo Thanksgiving da conta; reply/quote/meme para dar tração"
+  },
+  {
+   "reporter": "gleison",
+   "url": null,
+   "surface": null,
+   "used_in": null,
+   "pt": "@Mantle_Official reply \"→ Fluxion\": packet veio sem link exato; a Bruna achou o status 2126285040611201128 ao ler a thread"
+  }
+ ],
  "discarded_tips": [
   {
    "url": "https://x.com/xStocksFi/status/2126300018349138226",
@@ -89,15 +227,20 @@
  ],
  "pending": [
   "Escolhas do Hadukem nos cards COMUNIDADE K1-K25 de 27/11",
-  "Escolhas do card do dia 28/11 (emitir modal quando ele pedir)"
+  "Escolhas do card 28/11 reemitido (C1-C3, P1-P3)"
  ],
  "held": [],
  "carryover": [
-  "Packet 09:00 do Gleison de 28/11 nao encontrado as 09:20: lacuna",
   "Bruno e Mathias sem packet desde 27/11",
-  "Bug da data do fecho 21:30 (UTC x Fortaleza) segue aberto"
+  "Bug da data do fecho 21:30 (UTC x Fortaleza) segue aberto",
+  "C1-C3 do card 28/11 valem amanhã se não houver escolha (reply da Mantle, bottrangg 4/8, vídeo Thanksgiving)",
+  "Bruno e Mathias: segundo dia sem packet"
  ],
- "reporter_eod": {},
+ "reporter_eod": {
+  "gleison": "ronda 09:00 feita (packet 09:04: Fluxion Thanksgiving, bottrangg 4/8, reply da Mantle sem link exato); 12:00, 15:00 e 18:00 sem packet no canal; log próprio em agentes/gleison/logs (1270ea9); teto de uso em 98%",
+  "bruno": "sem entrega no dia",
+  "mathias": "sem entrega no dia"
+ },
  "page": [
   {
    "code": "E1",
@@ -126,5 +269,6 @@
    "b": "woman: 'you can't trade stocks on a weekend' / cat: [sitting on mantle, unbothered]",
    "c": "woman: 'the bell rings monday' / cat: 'bells are for boxing.'"
   }
- ]
+ ],
+ "notes_pt": "Fecho 21:30 de 28/11, mesclado com o card da manhã (nada apagado). A edição da manhã (E1, P1, M1) foi gravada às 09:20 sem o packet do Gleison; às ~13:15 o card foi reemitido clicável a pedido do Hadukem (C1-C3 COMUNIDADE do packet das 09:00 + P1-P3) e entrou como segunda edição. Nenhuma escolha do Hadukem até o fecho, em nenhum dos dois cards nem nos cards COMUNIDADE K1-K25 de 27/11: escolha e porquê ficam sem valor e o page segue como estava (opções da manhã, não escolha). P2 (xStocks) está em discarded_tips como usado em 27/11 e entrou no card reemitido só como reserva: cai se já saiu. P1, P2 e P3 sem packet de repórter: origem não confirmada. Bruno e Mathias sem entrega no dia."
 }
