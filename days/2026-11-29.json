@@ -1,111 +1,127 @@
 {
-  "date": "2026-11-29",
-  "editions": [
-    {
-      "slot": "manha",
-      "time": "09:20",
-      "source": "Gleison ronda 09:00 29/11: nenhum packet novo; Bruno e Mathias sem packet",
-      "items": [
-        "P1",
-        "P2",
-        "M1"
-      ]
-    }
-  ],
-  "escolhas_log": [
-    {
-      "code": "P1",
-      "origem": "bruna (post próprio; sem packet novo)",
-      "reporter": "origem não confirmada (post próprio da Bruna)",
-      "slot_sugerido": "09:40",
-      "surface": "POST",
-      "escolha": null,
-      "porque": null
-    },
-    {
-      "code": "P2",
-      "origem": "bruna (post próprio; sem packet novo)",
-      "reporter": "origem não confirmada (post próprio da Bruna)",
-      "slot_sugerido": "10:40",
-      "surface": "POST",
-      "escolha": null,
-      "porque": null
-    },
-    {
-      "code": "M1",
-      "origem": "bruna (post próprio; sem packet novo)",
-      "reporter": "origem não confirmada (post próprio da Bruna)",
-      "slot_sugerido": "11:40",
-      "surface": "POST (meme)",
-      "escolha": null,
-      "porque": null
-    }
-  ],
-  "style_rules": {
-    "herdadas": "ver days/2026-11-27.json; sem esqueleto market closes / 24/7 / liquidity"
+ "date": "2026-11-29",
+ "editions": [
+  {
+   "slot": "manha",
+   "time": "09:20",
+   "source": "Gleison ronda 09:00 29/11: nenhum packet novo; Bruno e Mathias sem packet",
+   "items": [
+    "P1",
+    "P2",
+    "M1"
+   ]
   },
-  "quality_feedback": [],
-  "reporter_tips": [],
-  "discarded_tips": [
-    {
-      "url": "https://x.com/Fluxion_network/status/2126477270155972981",
-      "motivo": "fora da janela de 24h (post de 28/11 00:44 UTC)"
-    },
-    {
-      "url": "https://x.com/Mantle_Official/status/2126285040611201128",
-      "motivo": "fora da janela (thread de 27/11)"
-    },
-    {
-      "url": "https://x.com/bottrangg/status/2126183432543965368",
-      "motivo": "fora da janela (27/11)"
-    },
-    {
-      "url": null,
-      "motivo": "Bybit 29/11: posts genéricos de marca, sem gancho (Gleison)"
-    }
-  ],
-  "pending": [
-    "Escolhas do card 29/11 (P1, P2, M1)",
-    "Escolhas COMUNIDADE K1-K25 de 27/11 e card 28/11 sem resposta"
-  ],
-  "held": [],
-  "carryover": [
-    "Gleison 15:00: busca logada q=fluxion (COMUNIDADE) + link exato do reply da Mantle; se vier, complemento 29/11",
-    "Bruno e Mathias: terceiro dia sem packet (Weekend Resume de domingo ausente)",
-    "Bug da data do fecho 21:30 (UTC x Fortaleza)",
-    "SOP do Gleison: CIAN e KiiChain como contas paradas (commit bd516e2 na branch agentes/bruna/sop-gleison-handles)"
-  ],
-  "reporter_eod": {},
-  "page": [
-    {
-      "code": "P1",
-      "url": null,
-      "surface": "POST",
-      "slot_sugerido": "09:40",
-      "tema": "pergunta de comunidade: qual ação onchain",
-      "a": "one stock you'd want in your wallet that isn't onchain yet. go.",
-      "b": "name a stock that still lives only in a brokerage app. we'll wait.",
-      "c": "question for the timeline: which ticker should be the next one onchain, and why?"
-    },
-    {
-      "code": "P2",
-      "url": null,
-      "surface": "POST",
-      "slot_sugerido": "10:40",
-      "tema": "explicador: o que é ação tokenizada",
-      "a": "tokenized stock, one line: a token that tracks a share, sitting in your own wallet.",
-      "b": "a tokenized stock is a stock that learned to use a wallet. that's the whole trick.",
-      "c": "most people asking 'what's a tokenized stock' already own the answer: a share, just held onchain. what's still confusing about it?"
-    },
-    {
-      "code": "M1",
-      "url": null,
-      "surface": "POST (meme)",
-      "slot_sugerido": "11:40",
-      "tema": "Drake hotline bling",
-      "a": "drake no: 'waiting for monday to look at my stocks' / drake yes: 'checking them onchain on a sunday'",
-      "b": "drake no: 'brokerage app login + 2FA + captcha' / drake yes: 'wallet'",
-      "c": "drake no: 'explaining tokenized stocks at thanksgiving' / drake yes: 'sending the fluxion link'"
-    }
-  ]
+  {
+   "slot": "manha (reenvio)",
+   "time": "~10:30",
+   "source": "pedido do Hadukem: reenviar no formato clicável",
+   "items": [
+    "P1",
+    "P2",
+    "M1"
+   ]
+  }
+ ],
+ "escolhas_log": [
+  {
+   "code": "P1",
+   "origem": "bruna (post próprio; sem packet novo)",
+   "reporter": "origem não confirmada (post próprio da Bruna)",
+   "slot_sugerido": "09:40",
+   "surface": "POST",
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  },
+  {
+   "code": "P2",
+   "origem": "bruna (post próprio; sem packet novo)",
+   "reporter": "origem não confirmada (post próprio da Bruna)",
+   "slot_sugerido": "10:40",
+   "surface": "POST",
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  },
+  {
+   "code": "M1",
+   "origem": "bruna (post próprio; sem packet novo)",
+   "reporter": "origem não confirmada (post próprio da Bruna)",
+   "slot_sugerido": "11:40",
+   "surface": "POST (meme)",
+   "escolha": null,
+   "porque": "sem escolha do Hadukem até o fecho 21:30"
+  }
+ ],
+ "style_rules": {
+  "herdadas": "ver days/2026-11-27.json; sem esqueleto market closes / 24/7 / liquidity"
+ },
+ "quality_feedback": [],
+ "reporter_tips": [],
+ "discarded_tips": [
+  {
+   "url": "https://x.com/Fluxion_network/status/2126477270155972981",
+   "motivo": "fora da janela de 24h (post de 28/11 00:44 UTC)"
+  },
+  {
+   "url": "https://x.com/Mantle_Official/status/2126285040611201128",
+   "motivo": "fora da janela (thread de 27/11)"
+  },
+  {
+   "url": "https://x.com/bottrangg/status/2126183432543965368",
+   "motivo": "fora da janela (27/11)"
+  },
+  {
+   "url": null,
+   "motivo": "Bybit 29/11: posts genéricos de marca, sem gancho (Gleison)"
+  }
+ ],
+ "pending": [
+  "Escolhas do card 29/11 (P1, P2, M1)",
+  "Escolhas COMUNIDADE K1-K25 de 27/11 e card 28/11 sem resposta"
+ ],
+ "held": [],
+ "carryover": [
+  "Gleison 15:00: busca logada q=fluxion (COMUNIDADE) + link exato do reply da Mantle; se vier, complemento 29/11",
+  "Bruno e Mathias: terceiro dia sem packet (Weekend Resume de domingo ausente)",
+  "Bug da data do fecho 21:30 (UTC x Fortaleza)",
+  "SOP do Gleison: CIAN e KiiChain como contas paradas (commit bd516e2 na branch agentes/bruna/sop-gleison-handles)",
+  "Nota Securitize Q&A CNBC do Mathias para a edição de segunda (fora da janela, não é TIP)"
+ ],
+ "reporter_eod": {
+  "gleison": "ronda 09:00 sem packet novo (parceiros sem gancho); lacunas CIAN/Kii declaradas; demais rondas sem packet no canal",
+  "bruno": "sem entrega no dia",
+  "mathias": "Weekend Resume entregue: zero TIP na janela; nota Securitize/CNBC (https://x.com/Securitize/status/2126337805718888771) para segunda"
+ },
+ "page": [
+  {
+   "code": "P1",
+   "url": null,
+   "surface": "POST",
+   "slot_sugerido": "09:40",
+   "tema": "pergunta de comunidade: qual ação onchain",
+   "a": "one stock you'd want in your wallet that isn't onchain yet. go.",
+   "b": "name a stock that still lives only in a brokerage app. we'll wait.",
+   "c": "question for the timeline: which ticker should be the next one onchain, and why?"
+  },
+  {
+   "code": "P2",
+   "url": null,
+   "surface": "POST",
+   "slot_sugerido": "10:40",
+   "tema": "explicador: o que é ação tokenizada",
+   "a": "tokenized stock, one line: a token that tracks a share, sitting in your own wallet.",
+   "b": "a tokenized stock is a stock that learned to use a wallet. that's the whole trick.",
+   "c": "most people asking 'what's a tokenized stock' already own the answer: a share, just held onchain. what's still confusing about it?"
+  },
+  {
+   "code": "M1",
+   "url": null,
+   "surface": "POST (meme)",
+   "slot_sugerido": "11:40",
+   "tema": "Drake hotline bling",
+   "a": "drake no: 'waiting for monday to look at my stocks' / drake yes: 'checking them onchain on a sunday'",
+   "b": "drake no: 'brokerage app login + 2FA + captcha' / drake yes: 'wallet'",
+   "c": "drake no: 'explaining tokenized stocks at thanksgiving' / drake yes: 'sending the fluxion link'"
+  }
+ ],
+ "notes_pt": "Fecho 21:30 de 29/11 mesclado com o card da manhã (nada apagado). Card P1, P2, M1 emitido às 09:20 sem packet novo e reenviado clicável a pedido do Hadukem. Nenhuma escolha do Hadukem até o fecho: escolha e porquê vazios e page segue como estava (opções, não escolha). Itens são posts próprios: origem não confirmada. Bruno sem entrega pelo terceiro dia; Mathias fez o Weekend Resume sem TIP."
 }
