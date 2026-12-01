@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "editions": [
+    {
+      "slot": "manha (november wrapped)",
+      "time": "10:11",
+      "source": "Dados verificados do Gleison de 30/11 (fluxion.network stats API + xread) + 2 artes do Estúdio Fluxion (wrapped_post1.png e wrapped_post6.png); lacuna mantida para '$10M+ em 6 dias' (sem fonte). Ronda 01/12 12:20 UTC do Gleison incluída em reporter_tips.",
+      "items": [
+        "NOVEMBER_WRAPPED_THREAD",
+        "NOVEMBER_WRAPPED_SINGLE"
+      ]
+    }
+  ],
+  "escolhas_log": [
+    {
+      "code": "NOVEMBER_WRAPPED_THREAD",
+      "reporter": "gleison",
+      "origem": "pacote November Wrapped 30/11 + artes Estúdio Fluxion (post 1 e post 6 v5)",
+      "slot_sugerido": "01/12",
+      "surface": "POST (thread 6 tweets)",
+      "escolha": null,
+      "porque": "card enviado na DM do @vinicius em 01/12 aguardando APROVAR/RECUSAR"
+    },
+    {
+      "code": "NOVEMBER_WRAPPED_SINGLE",
+      "reporter": "gleison",
+      "origem": "pacote November Wrapped 30/11 (3 ângulos a/b/c)",
+      "slot_sugerido": "01/12",
+      "surface": "POST",
+      "escolha": null,
+      "porque": "card enviado na DM do @vinicius em 01/12 aguardando APROVAR/RECUSAR"
+    }
+  ],
+  "style_rules": {
+    "herdadas": "ver days/2026-11-30.json; sem esqueleto market closes / 24/7 / liquidity; número sem fonte não entra"
+  },
+  "quality_feedback": [],
+  "reporter_tips": [
+    {
+      "reporter": "gleison",
+      "ronda": "09:00 (12:20 UTC)",
+      "surface": "QUOTE / POST",
+      "url": "https://x.com/xStocksFi/status/2127732690485203406",
+      "resumo": "David Ripley (xStocks) no CNBC: demanda de stablecoin migrando do dólar para ações tokenizadas"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "09:00 (12:20 UTC)",
+      "surface": "QUOTE / POST",
+      "url": "https://x.com/SkyEcosystem/status/2127538631464407451",
+      "resumo": "Governança da Sky desativa novos empréstimos em stUSDS após settlement do pacote Galaxy para preservar liquidez"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "09:00 (12:20 UTC)",
+      "surface": "POST / QUOTE",
+      "url": "https://x.com/KiiChainio/status/2127513000340779385",
+      "resumo": "KiiChain abre beta testing do app para até 50 testadores pagando $KII e XP por bug válido"
+    }
+  ],
+  "discarded_tips": [],
+  "pending": [
+    "APROVAR/RECUSAR do @vinicius na DM para NOVEMBER_WRAPPED_THREAD e NOVEMBER_WRAPPED_SINGLE",
+    "Rondas 15:00 e 18:00 do Gleison (volume dias fechados, 7d, TOP 5 tokens Fluxion e TOP 5 Wall Street)",
+    "Motion de terça 01/12 do Estúdio Fluxion (entrega até 18:00 ou aviso às 12:00)"
+  ],
+  "held": [],
+  "carryover": [
+    "Artes da thread November Wrapped (post 1 e post 6 v5) já entregues na DM do @vinicius",
+    "Fluxion_network sem post desde 28/11 00:44 UTC"
+  ],
+  "reporter_eod": {},
+  "page": [
+    {
+      "code": "NOVEMBER_WRAPPED_THREAD",
+      "surface": "POST (thread 6 tweets)",
+      "slot": "01/12",
+      "link": null,
+      "texto": "Thread de 6 tweets (november on fluxion) enviada na DM do @vinicius com wrapped_post1.png e wrapped_post6.png"
+    },
+    {
+      "code": "NOVEMBER_WRAPPED_SINGLE",
+      "surface": "POST",
+      "slot": "01/12",
+      "link": null,
+      "a": "november on fluxion: $43.0m in volume, $14.72m peak day on nov 4, $6.9m tvl, wANTx live on nov 20.",
+      "b": "$43.0m in november, $14.72m in a single day, and wANTx live on day one. not bad for a venue that doesn't have a closing bell.",
+      "c": "$43.0m traded on fluxion in november while mantle hit $183m in rwa transfers. which pool surprised you most?"
+    }
+  ],
+  "notes_pt": "Card November Wrapped (thread de 6 + post único a/b/c + 2 artes do Estúdio) enviado na DM do @vinicius com APROVAR/RECUSAR. Números restritos às fontes verificadas do Gleison de 30/11 ($10M+ em 6 dias mantido fora)."
+}
