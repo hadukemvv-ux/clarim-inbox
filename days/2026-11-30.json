@@ -1,16 +1,151 @@
-{"date":"2026-11-30","editions":[{"slot":"manha","time":"09:20","source":"Sem packet do Gleison 09:00 de 30/11 no repo; Mathias Weekend Resume 29/11 sem TIP (só nota Securitize, concorrência); Bruno sem packet","items":["P1","P2","M1"]}],
-"escolhas_log":[
-{"code":"P1","reporter":"mathias","origem":"nota Securitize do Weekend Resume (concorrência: só dado, sem link/perfil)","slot_sugerido":"09:40","surface":"POST","escolha":null},
-{"code":"P2","reporter":"origem não confirmada (post próprio da Bruna)","slot_sugerido":"10:40","surface":"POST","escolha":null},
-{"code":"M1","reporter":"origem não confirmada (post próprio da Bruna)","slot_sugerido":"11:40","surface":"POST (meme)","escolha":null}],
-"style_rules":{"herdadas":"ver days/2026-11-27.json; sem esqueleto market closes / 24/7 / liquidity"},
-"quality_feedback":[],"reporter_tips":[],
-"discarded_tips":[{"url":"https://x.com/Securitize/status/2126337805718888771","motivo":"concorrência (beat Mathias) e fora da janela de 24h; vira só gancho de P1"}],
-"pending":["Escolhas card 30/11 (P1,P2,M1)","Escolhas 29/11 P1,P2,M1 sem resposta","COMUNIDADE K1-K25 27/11 e card 28/11 sem resposta"],
-"held":[],
-"carryover":["Gleison: sem packet 09:00 30/11; se chegar, complemento 30/11","Bruno: 4º dia sem packet","Bug data fecho 21:30 (UTC x Fortaleza)","SOP Gleison CIAN/KiiChain na branch agentes/bruna/sop-gleison-handles sem PR","Semana enxuta termina hoje 30/11"],
-"reporter_eod":{},
-"page":[
-{"code":"P1","surface":"POST","slot":"09:40","link":null,"a":"Same share. Same rights. The only thing that moves onchain is the record of who owns it. That's the whole trick.","b":"Tokenized stocks explained in one line: your broker's spreadsheet, but everyone can check it.","c":"Honest question: if the share stays the same security, what's the first thing you'd want onchain ownership to change for you?"},
-{"code":"P2","surface":"POST","slot":"10:40","link":null,"a":"Monday checklist: coffee, calendar, one tokenized stock you actually understand.","b":"New week. Same question from the group chat: 'wait, so is it a real share?'","c":"What's one thing about xStocks on Mantle you still find confusing? We'll answer the best ones this week."},
-{"code":"M1","surface":"POST (meme)","slot":"11:40","link":null,"a":"Distracted boyfriend: 'reading the whole prospectus' looking at 'checking the onchain record in two clicks'.","b":"Monday mood: 'me opening the portfolio' / 'the portfolio opening Monday with me'.","c":"Two buttons meme: 'understand how it works' vs 'ask in the replies'. Sweating guy picks replies."}]}
+{
+  "date": "2026-11-30",
+  "editions": [
+    {
+      "slot": "manha",
+      "time": "09:20",
+      "source": "Sem packet do Gleison 09:00 de 30/11 no repo; Mathias Weekend Resume 29/11 sem TIP (só nota Securitize, concorrência); Bruno sem packet",
+      "items": [
+        "P1",
+        "P2",
+        "M1"
+      ]
+    },
+    {
+      "slot": "extra (november wrapped)",
+      "time": "17:30",
+      "source": "Dados ao vivo do Gleison 16:00 Fortaleza (fluxion.network stats API + xread top 3 posts); lacuna declarada para '$10M+ em 6 dias'",
+      "items": [
+        "NOVEMBER_WRAPPED_THREAD"
+      ]
+    }
+  ],
+  "escolhas_log": [
+    {
+      "code": "P1",
+      "reporter": "mathias",
+      "origem": "nota Securitize do Weekend Resume (concorrência: só dado, sem link/perfil)",
+      "slot_sugerido": "09:40",
+      "surface": "POST",
+      "escolha": null,
+      "porque": "sem escolha do Hadukem até o fecho 21:30"
+    },
+    {
+      "code": "P2",
+      "reporter": "origem não confirmada (post próprio da Bruna)",
+      "slot_sugerido": "10:40",
+      "surface": "POST",
+      "escolha": null,
+      "porque": "sem escolha do Hadukem até o fecho 21:30"
+    },
+    {
+      "code": "M1",
+      "reporter": "origem não confirmada (post próprio da Bruna)",
+      "slot_sugerido": "11:40",
+      "surface": "POST (meme)",
+      "escolha": null,
+      "porque": "sem escolha do Hadukem até o fecho 21:30"
+    },
+    {
+      "code": "NOVEMBER_WRAPPED_THREAD",
+      "reporter": "gleison",
+      "origem": "pacote November Wrapped (dados ao vivo fluxion.network + top 3 posts novembro)",
+      "slot_sugerido": "30/11",
+      "surface": "POST (thread 6 tweets)",
+      "escolha": "thread de 6 posts",
+      "porque": "Hadukem escolheu a thread de 6 posts e pediu artes de abertura ($43.0M) e fecho ao Estúdio Fluxion"
+    }
+  ],
+  "style_rules": {
+    "herdadas": "ver days/2026-11-27.json; sem esqueleto market closes / 24/7 / liquidity",
+    "novembro_wrapped_e_estudio": "Motion: 60 fps obrigatório, trilha om sound (-14 LUFS), 20-30s, arco emocional novo do gato (sem repetir $10M). Calendário editorial dezembro 2026 travado (PR #391)."
+  },
+  "quality_feedback": [
+    "Motion RWA $183M recusado pelo Hadukem ('quase bom, mas não entrega'): exigiu 60 fps, trilha om sound, 20-30s e arco novo do gato."
+  ],
+  "reporter_tips": [
+    {
+      "reporter": "gleison",
+      "ronda": "09:00",
+      "surface": "MOTION / QUOTE",
+      "url": "https://x.com/Mantle_Official/status/2127372121135603931",
+      "resumo": "Mantle 30d: US$ 183M em transferências RWA (7x), private credit 150M+ e NVDAx a SPCXx"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "09:00",
+      "surface": "POST",
+      "url": "https://x.com/xStocksFi/status/2127135449747706137",
+      "resumo": "Maior IPO tokenizado pelo xStocks chegou à Kamino (Solana)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00",
+      "surface": "MOTION",
+      "url": "https://x.com/SkyEcosystem/status/2127409556276044073",
+      "resumo": "Grupo liderado pela Galaxy compra ~3,2B SKY (~US$ 103M)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00",
+      "surface": "POST / QUOTE",
+      "url": "https://x.com/xStocksFi/status/2127376292970701032",
+      "resumo": "xStocks saiu de US$ 1B para US$ 11B em volume negociado com 1.500 ativos"
+    }
+  ],
+  "discarded_tips": [
+    {
+      "url": "https://x.com/Securitize/status/2126337805718888771",
+      "motivo": "concorrência (beat Mathias) e fora da janela de 24h; vira só gancho de P1"
+    }
+  ],
+  "pending": [
+    "Escolhas card 30/11 (P1,P2,M1)",
+    "Escolhas 29/11 P1,P2,M1 sem resposta",
+    "COMUNIDADE K1-K25 27/11 e card 28/11 sem resposta",
+    "Artes de abertura e fecho da thread November Wrapped em renderização no Nitro pelo Estúdio Fluxion"
+  ],
+  "held": [],
+  "carryover": [
+    "Bruno: 4º dia sem packet",
+    "Mathias: sem entrega nas rondas de segunda 30/11",
+    "Bug data fecho 21:30 (UTC x Fortaleza)",
+    "SOP Gleison CIAN/KiiChain na branch agentes/bruna/sop-gleison-handles sem PR",
+    "Dezembro inicia amanhã 01/12 com calendário editorial fixo (PR #391) e novo beat do Gleison (métricas do site Fluxion + alerta APR >= 1000%)"
+  ],
+  "reporter_eod": {
+    "gleison": "2 rondas X (09:00 e 15:00, 4 packets) + leitura ao vivo fluxion.network/pool + dados completos do November Wrapped (16:00 Fortaleza). Log em agentes/gleison/logs.",
+    "bruno": "sem entrega no dia (4º dia consecutivo sem packet).",
+    "mathias": "sem entrega no dia (rondas 09:00 e 12:00 não entregues)."
+  },
+  "page": [
+    {
+      "code": "P1",
+      "surface": "POST",
+      "slot": "09:40",
+      "link": null,
+      "a": "Same share. Same rights. The only thing that moves onchain is the record of who owns it. That's the whole trick.",
+      "b": "Tokenized stocks explained in one line: your broker's spreadsheet, but everyone can check it.",
+      "c": "Honest question: if the share stays the same security, what's the first thing you'd want onchain ownership to change for you?"
+    },
+    {
+      "code": "P2",
+      "surface": "POST",
+      "slot": "10:40",
+      "link": null,
+      "a": "Monday checklist: coffee, calendar, one tokenized stock you actually understand.",
+      "b": "New week. Same question from the group chat: 'wait, so is it a real share?'",
+      "c": "What's one thing about xStocks on Mantle you still find confusing? We'll answer the best ones this week."
+    },
+    {
+      "code": "M1",
+      "surface": "POST (meme)",
+      "slot": "11:40",
+      "link": null,
+      "a": "Distracted boyfriend: 'reading the whole prospectus' looking at 'checking the onchain record in two clicks'.",
+      "b": "Monday mood: 'me opening the portfolio' / 'the portfolio opening Monday with me'.",
+      "c": "Two buttons meme: 'understand how it works' vs 'ask in the replies'. Sweating guy picks replies."
+    }
+  ],
+  "notes_pt": "Fecho de 30/11 mesclado com a edição da manhã (preservando editions e page P1/P2/M1, que seguem sem escolha do Hadukem). Adicionada a edição extra do FLUXION · NOVEMBER WRAPPED: Hadukem escolheu a thread de 6 posts e pediu artes de abertura e fecho ao Estúdio Fluxion. Lacunas: '$10M+ em 6 dias' não consta na API da Fluxion; Bruno (4º dia) e Mathias sem entrega no dia."
+}
