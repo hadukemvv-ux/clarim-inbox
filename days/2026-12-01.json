@@ -2,6 +2,18 @@
   "date": "2026-12-01",
   "editions": [
     {
+      "slot": "manha",
+      "time": "09:20",
+      "source": "Gleison ronda 09:00 (agentes/gleison/logs/clarim/logs/gleison/2026-12-01.md) + leitura ao vivo fluxion.network/pool (12:20 UTC); Bruno e Mathias sem packet até 09:20",
+      "items": [
+        "P1",
+        "P2",
+        "P3",
+        "M1",
+        "P4"
+      ]
+    },
+    {
       "slot": "manha (november wrapped)",
       "time": "10:11",
       "source": "Dados verificados do Gleison de 30/11 (fluxion.network stats API + xread) + 2 artes do Estúdio Fluxion (wrapped_post1.png e wrapped_post6.png); lacuna mantida para '$10M+ em 6 dias' (sem fonte). Ronda 01/12 12:20 UTC do Gleison incluída em reporter_tips.",
@@ -12,6 +24,51 @@
     }
   ],
   "escolhas_log": [
+    {
+      "code": "P1",
+      "reporter": "gleison",
+      "origem": "https://x.com/xStocksFi/status/2127732690485203406",
+      "slot_sugerido": "09:40",
+      "surface": "QUOTE",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P2",
+      "reporter": "gleison",
+      "origem": "https://x.com/KiiChainio/status/2127513000340779385",
+      "slot_sugerido": "10:20",
+      "surface": "QUOTE",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P3",
+      "reporter": "gleison",
+      "origem": "https://x.com/SkyEcosystem/status/2127538631464407451",
+      "slot_sugerido": "11:00",
+      "surface": "REPLY",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "M1",
+      "reporter": "bruna",
+      "origem": "post próprio (TVL $7.05M em 01/12)",
+      "slot_sugerido": "11:40",
+      "surface": "MEME",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P4",
+      "reporter": "gleison",
+      "origem": "fluxion.network/pool ao vivo 12:20 UTC ($7,054,204.87 TVL)",
+      "slot_sugerido": "12:30",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
+    },
     {
       "code": "NOVEMBER_WRAPPED_THREAD",
       "reporter": "gleison",
@@ -60,6 +117,7 @@
   ],
   "discarded_tips": [],
   "pending": [
+    "Escolhas do @vinicius no card clicável da manhã (P1-P4 + M1)",
     "APROVAR/RECUSAR do @vinicius na DM para NOVEMBER_WRAPPED_THREAD e NOVEMBER_WRAPPED_SINGLE",
     "Rondas 15:00 e 18:00 do Gleison (volume dias fechados, 7d, TOP 5 tokens Fluxion e TOP 5 Wall Street)",
     "Motion de terça 01/12 do Estúdio Fluxion (entrega até 18:00 ou aviso às 12:00)"
@@ -68,6 +126,11 @@
   "carryover": [
     "Artes da thread November Wrapped (post 1 e post 6 v5) já entregues na DM do @vinicius",
     "Fluxion_network sem post desde 28/11 00:44 UTC"
+  ],
+  "lacunas": [
+    "COMUNIDADE: sem menções verificadas na ronda 09:00 do Gleison.",
+    "Mantle/Bybit: posts de hoje (Pieces of 8 / 8 anos Bybit) descartados por serem campanha de exchange sem gancho Fluxion.",
+    "Bruno e Mathias: sem packet entregue até 09:20."
   ],
   "reporter_eod": {},
   "page": [
@@ -88,5 +151,5 @@
       "c": "$43.0m traded on fluxion in november while mantle hit $183m in rwa transfers. which pool surprised you most?"
     }
   ],
-  "notes_pt": "Card November Wrapped (thread de 6 + post único a/b/c + 2 artes do Estúdio) enviado na DM do @vinicius com APROVAR/RECUSAR. Números restritos às fontes verificadas do Gleison de 30/11 ($10M+ em 6 dias mantido fora)."
+  "notes_pt": "Edição da manhã de 01/12/2026 emitida no card clicável com 5 itens (P1-P4 + M1) para slots 09:40-12:30 BRT, mesclada com o card November Wrapped (thread de 6 + post único a/b/c + 2 artes do Estúdio)."
 }
