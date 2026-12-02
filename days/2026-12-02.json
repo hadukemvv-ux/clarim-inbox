@@ -12,6 +12,18 @@
         "P4",
         "M1"
       ]
+    },
+    {
+      "slot": "atualizacao_1130",
+      "time": "11:30",
+      "source": "Gleison reconfirmação 13:36 UTC (ranking fechado 01/12 + pool ANTx) + Bruno (2 packets: NVDA Senado 13:41 UTC, Anthropic S-1/ANTx 13:46 UTC) + Mathias (2 packets: 67 opt-outs OKX+ICE 13:38 UTC, xStocks +4.6% vs -31% 13:40 UTC)",
+      "items": [
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ]
     }
   ],
   "escolhas_log": [
@@ -45,7 +57,7 @@
     {
       "code": "P4",
       "reporter": "gleison",
-      "origem": "https://stockanalysis.com/markets/active/ (leitura em curso 01/12 20:57 UTC: NVDA +3.36% e Anthropic +5.44% no top 5 volume EUA)",
+      "origem": "https://stockanalysis.com/markets/active/ (fechamento 01/12 lido 13:36 UTC: NVDA #4 203.4M, ANT #5 172.2M) + https://app.fluxion.network/pool/0x8677efc7853e6ac8a99aa878124e4a4ed5454d1c?protocol=v3 (wANTx TVL $30.14, vol $0.20, parada desde 20/11; wNVDAx TVL $94.508)",
       "slot_sugerido": "12:10",
       "surface": "POST",
       "escolha": null,
@@ -59,10 +71,46 @@
       "surface": "MEME",
       "escolha": null,
       "porque": null
+    },
+    {
+      "code": "P5",
+      "reporter": "bruno",
+      "origem": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls (lida 13:41 UTC: audiência 03/12 10:00 AM ET, testemunha única Jensen Huang)",
+      "slot_sugerido": "14:00",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P6",
+      "reporter": "bruno",
+      "origem": "https://www.anthropic.com/news/s1-sec (lida 13:46 UTC) + pool wANTx/USDC (TVL $30.14, vol $0.20, 12 dias parada)",
+      "slot_sugerido": "15:00",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P7",
+      "reporter": "mathias",
+      "origem": "https://www.reuters.com/legal/government/okxice-launch-24-7-trading-tokenized-us-securities-2026-11-11/ + https://www.okx.com/en-us/okxicetsv (67 empresas pediram para ficar fora; venue regulado abriu 23/11 com 6 tickers)",
+      "slot_sugerido": "16:00",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P8",
+      "reporter": "mathias",
+      "origem": "https://xstocks.fi/us/news/the-fed-looks-past-the-equity-correction-as-payrolls-set-the-tone-for-the-fomc (lida 13:40 UTC: +4.6% semanal com NVDAx vs -31% sem NVDAx)",
+      "slot_sugerido": "17:00",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
     }
   ],
   "style_rules": {
-    "herdadas": "ver days/2026-12-01.json; nunca citar outra DEX por nome; não repetir links de 01/12; só números com fonte e horário UTC"
+    "herdadas": "ver days/2026-12-01.json; nunca citar outra DEX ou concorrente por nome; não repetir links de 01/12; só números com fonte e horário UTC; ANTx apenas como listado, nunca como liquidez"
   },
   "quality_feedback": [],
   "reporter_tips": [
@@ -79,6 +127,41 @@
       "surface": "ALERTA",
       "url": "https://x.com/Fluxion_network/status/2127962412498207226",
       "resumo": "Post no ar em 02/12 03:05 UTC cita ~42M em novembro vs 43.2M da API"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "11:30 (13:36 UTC)",
+      "surface": "POST",
+      "url": "https://stockanalysis.com/markets/active/",
+      "resumo": "Fechamento 01/12 confirmado: NVDA #4 (203.4M) e Anthropic ANT #5 (172.2M); pool wANTx/USDC parada há 12 dias ($30.14 TVL, $0.20 vol)"
+    },
+    {
+      "reporter": "bruno",
+      "ronda": "11:30 (13:41 UTC)",
+      "surface": "POST",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "resumo": "Audiência no Senado dos EUA em 03/12 10:00 AM ET sobre export controls de IA com Jensen Huang (NVIDIA) como única testemunha"
+    },
+    {
+      "reporter": "bruno",
+      "ronda": "11:30 (13:46 UTC)",
+      "surface": "POST",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "resumo": "S-1 público da Anthropic (ANT) vs versão tokenizada wANTx listada na Fluxion sem liquidez ativa"
+    },
+    {
+      "reporter": "mathias",
+      "ronda": "11:30 (13:38 UTC)",
+      "surface": "POST",
+      "url": "https://www.reuters.com/legal/government/okxice-launch-24-7-trading-tokenized-us-securities-2026-11-11/",
+      "resumo": "67 empresas pediram para ficar fora da tokenização no venue regulado que abriu em 23/11 com 6 tickers"
+    },
+    {
+      "reporter": "mathias",
+      "ronda": "11:30 (13:40 UTC)",
+      "surface": "POST",
+      "url": "https://xstocks.fi/us/news/the-fed-looks-past-the-equity-correction-as-payrolls-set-the-tone-for-the-fomc",
+      "resumo": "Volume on-chain semanal de xStocks subiu 4.6% com NVDAx, mas caiu 31% sem NVDAx"
     }
   ],
   "discarded_tips": [
@@ -88,17 +171,20 @@
     }
   ],
   "pending": [
-    "Escolhas do @vinicius no card clicável da manhã (P1-P4 + M1)",
+    "Escolhas do @vinicius na DM para P1-P3, M1 (manhã) e P4-P8 (atualização 11:30)",
+    "Triagem de COMUNIDADE das 12:00 do @gleison e envio do lote de respostas até 13:30",
     "BLOQUEADA: Thread November Wrapped aguarda direção nova do @vinicius (e alinhamento ~42M vs 43.2M)"
   ],
   "held": [],
   "carryover": [],
   "lacunas": [
-    "COMUNIDADE: sem menções verificadas na ronda 09:00 do Gleison (fica para a varredura das 12:00).",
-    "Bruno e Mathias: sem packet entregue até 09:20.",
+    "COMUNIDADE: aguardando triagem das 12:00 do @gleison (entrega prevista até 13:30).",
+    "Preços/dividendos/lockup de agregadores (Yahoo/Investing) nos packets do Bruno ficaram fora da copy por falta de fonte primária.",
+    "WSJ em paywall no packet de regulação do Mathias (número 67 via trecho indexado e secundárias DesignRush/MLQ.ai).",
+    "Bruno e Mathias sem sessão logada no X (links de origem são fontes primárias oficiais/jornalísticas).",
     "Kii Chain: handles do SOP devolvem conta antiga de outra pessoa; falta @ correto."
   ],
   "reporter_eod": {},
   "page": [],
-  "notes_pt": "Edição da manhã de 02/12/2026 emitida no card clicável com 5 itens (P1-P4 + M1) para slots 09:40-13:00 BRT. Thread November Wrapped marcada como BLOQUEADA aguardando direção nova do @vinicius."
+  "notes_pt": "Edição de 02/12/2026 atualizada às 11:30 BRT com P4 fechado (NVDA #4 e ANT #5 em 01/12 + pool wANTx parada há 12 dias) e P5-P8 (Bruno e Mathias), enviada na DM do @vinicius."
 }
