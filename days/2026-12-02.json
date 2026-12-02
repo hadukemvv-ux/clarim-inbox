@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-02",
+  "editions": [
+    {
+      "slot": "manha",
+      "time": "09:20",
+      "source": "Gleison PACKET 1 (09:56 UTC) + Ronda 09:00 (12:09 UTC) + Ronda 18:00 de 01/12 (stockanalysis.com 20:57 UTC); Bruno e Mathias sem packet até 09:20",
+      "items": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "M1"
+      ]
+    }
+  ],
+  "escolhas_log": [
+    {
+      "code": "P1",
+      "reporter": "gleison",
+      "origem": "https://x.com/xStocksFi/status/2127862847027679487",
+      "slot_sugerido": "09:40",
+      "surface": "QUOTE",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P2",
+      "reporter": "gleison",
+      "origem": "fluxion.network/api/stats/daily (12:52 UTC: $6.2M em 7d fechados 25/11-01/12, $6.96M TVL no fecho de 01/12)",
+      "slot_sugerido": "10:30",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P3",
+      "reporter": "gleison",
+      "origem": "https://www.bybit.com/en/bybit-anniversary-pieces-of-8 (lida 12:58 UTC: NVDA $100 e AAPL $50 tokenizadas nos prêmios; pré-inscrição até 03/12 09:59 UTC)",
+      "slot_sugerido": "11:20",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "P4",
+      "reporter": "gleison",
+      "origem": "https://stockanalysis.com/markets/active/ (leitura em curso 01/12 20:57 UTC: NVDA +3.36% e Anthropic +5.44% no top 5 volume EUA)",
+      "slot_sugerido": "12:10",
+      "surface": "POST",
+      "escolha": null,
+      "porque": null
+    },
+    {
+      "code": "M1",
+      "reporter": "bruna",
+      "origem": "post próprio (meme do gato 3D oficial)",
+      "slot_sugerido": "13:00",
+      "surface": "MEME",
+      "escolha": null,
+      "porque": null
+    }
+  ],
+  "style_rules": {
+    "herdadas": "ver days/2026-12-01.json; nunca citar outra DEX por nome; não repetir links de 01/12; só números com fonte e horário UTC"
+  },
+  "quality_feedback": [],
+  "reporter_tips": [
+    {
+      "reporter": "gleison",
+      "ronda": "09:00 (12:09 UTC)",
+      "surface": "QUOTE / POST",
+      "url": "https://x.com/xStocksFi/status/2127862847027679487",
+      "resumo": "xStocks anunciou 'Coming soon to Options' (01/12 20:30 UTC)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "09:00 (12:09 UTC)",
+      "surface": "ALERTA",
+      "url": "https://x.com/Fluxion_network/status/2127962412498207226",
+      "resumo": "Post no ar em 02/12 03:05 UTC cita ~42M em novembro vs 43.2M da API"
+    }
+  ],
+  "discarded_tips": [
+    {
+      "url": "https://www.bybit.com/en/bybit-anniversary-pieces-of-8",
+      "motivo": "Sem novo post da Bybit ou Mantle em 02/12 até 12:55 UTC; usado só como ângulo de post próprio sobre prêmios em ações tokenizadas sem alegar parceria."
+    }
+  ],
+  "pending": [
+    "Escolhas do @vinicius no card clicável da manhã (P1-P4 + M1)",
+    "BLOQUEADA: Thread November Wrapped aguarda direção nova do @vinicius (e alinhamento ~42M vs 43.2M)"
+  ],
+  "held": [],
+  "carryover": [],
+  "lacunas": [
+    "COMUNIDADE: sem menções verificadas na ronda 09:00 do Gleison (fica para a varredura das 12:00).",
+    "Bruno e Mathias: sem packet entregue até 09:20.",
+    "Kii Chain: handles do SOP devolvem conta antiga de outra pessoa; falta @ correto."
+  ],
+  "reporter_eod": {},
+  "page": [],
+  "notes_pt": "Edição da manhã de 02/12/2026 emitida no card clicável com 5 itens (P1-P4 + M1) para slots 09:40-13:00 BRT. Thread November Wrapped marcada como BLOQUEADA aguardando direção nova do @vinicius."
+}
