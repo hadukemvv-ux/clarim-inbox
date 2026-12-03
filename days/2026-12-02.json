@@ -12,6 +12,36 @@
         "P4",
         "M1"
       ]
+    },
+    {
+      "slot": "november_wrapped",
+      "time": "10:41",
+      "source": "Direção do Hadukem (13:36 UTC) + reconferência API stats Fluxion pelo Gleison (13:40-13:50 UTC)",
+      "items": [
+        "NOVEMBER_WRAPPED_SECA",
+        "NOVEMBER_WRAPPED_INSIDER"
+      ]
+    },
+    {
+      "slot": "atualizacao_1130",
+      "time": "11:30",
+      "source": "Gleison reconferência P4 (13:36 UTC) + Bruno PACKET 1-2 (13:40 UTC) + Mathias PACKET 1-2 (13:41 UTC)",
+      "items": [
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ]
+    },
+    {
+      "slot": "comunidade_1200",
+      "time": "12:07",
+      "source": "Gleison ronda 12:00 comunidade (15:04 UTC)",
+      "items": [
+        "C1",
+        "C2"
+      ]
     }
   ],
   "escolhas_log": [
@@ -21,8 +51,8 @@
       "origem": "https://x.com/xStocksFi/status/2127862847027679487",
       "slot_sugerido": "09:40",
       "surface": "QUOTE",
-      "escolha": null,
-      "porque": null
+      "escolha": "a",
+      "porque": "seco e informativo; c tem previsão 'my bet', fora (reescalado para 11:00)"
     },
     {
       "code": "P2",
@@ -30,8 +60,8 @@
       "origem": "fluxion.network/api/stats/daily (12:52 UTC: $6.2M em 7d fechados 25/11-01/12, $6.96M TVL no fecho de 01/12)",
       "slot_sugerido": "10:30",
       "surface": "POST",
-      "escolha": null,
-      "porque": null
+      "escolha": "b",
+      "porque": "humor com número verificado; manter $6.2m exato da API (reescalado para 12:00)"
     },
     {
       "code": "P3",
@@ -39,8 +69,8 @@
       "origem": "https://www.bybit.com/en/bybit-anniversary-pieces-of-8 (lida 12:58 UTC: NVDA $100 e AAPL $50 tokenizadas nos prêmios; pré-inscrição até 03/12 09:59 UTC)",
       "slot_sugerido": "11:20",
       "surface": "POST",
-      "escolha": null,
-      "porque": null
+      "escolha": "nenhuma",
+      "porque": "a e c soam como alfinetada na Bybit, parceira; b fica genérico"
     },
     {
       "code": "P4",
@@ -48,8 +78,8 @@
       "origem": "https://stockanalysis.com/markets/active/ (leitura em curso 01/12 20:57 UTC: NVDA +3.36% e Anthropic +5.44% no top 5 volume EUA)",
       "slot_sugerido": "12:10",
       "surface": "POST",
-      "escolha": null,
-      "porque": null
+      "escolha": "a (liberado 13:00)",
+      "porque": "condicionado à reconferência do ranking fechado de 01/12 e da pool ANTx; ambos confirmados pelo Gleison às 13:36-13:40 UTC"
     },
     {
       "code": "M1",
@@ -57,12 +87,76 @@
       "origem": "post próprio (meme do gato 3D oficial)",
       "slot_sugerido": "13:00",
       "surface": "MEME",
+      "escolha": "c",
+      "porque": "atemporal (a fala 'see you monday' numa quarta); pautado no #fluxion-x-arts, entra quando o Estúdio entregar"
+    },
+    {
+      "code": "NOVEMBER_WRAPPED",
+      "reporter": "bruna",
+      "origem": "API fluxion.network/api/stats/daily (US$ 43.208.764) + posts @Fluxion_network e @Mantle_Official",
+      "slot_sugerido": "12:30",
+      "surface": "THREAD",
+      "escolha": "desbloqueada (2 versões entregues às 10:41)",
+      "porque": "direção do Hadukem: 5-6 posts, número oficial US$ 43.208.764 e fontes ao lado de cada post; escolha entre versão seca e insider pendente até o fecho"
+    },
+    {
+      "code": "P5",
+      "reporter": "bruno",
+      "origem": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "slot_sugerido": "tarde",
+      "surface": "POST",
       "escolha": null,
-      "porque": null
+      "porque": "sem escolha registrada até o fecho 21:30"
+    },
+    {
+      "code": "P6",
+      "reporter": "bruno",
+      "origem": "https://www.anthropic.com/news/s1-sec",
+      "slot_sugerido": "tarde",
+      "surface": "POST",
+      "escolha": null,
+      "porque": "sem escolha registrada até o fecho 21:30"
+    },
+    {
+      "code": "P7",
+      "reporter": "mathias",
+      "origem": "https://www.reuters.com/legal/government/okxice-launch-24-7-trading-tokenized-us-securities-2026-11-11/",
+      "slot_sugerido": "tarde",
+      "surface": "POST",
+      "escolha": null,
+      "porque": "sem escolha registrada até o fecho 21:30"
+    },
+    {
+      "code": "P8",
+      "reporter": "mathias",
+      "origem": "https://xstocks.fi/us/news/the-fed-looks-past-the-equity-correction-as-payrolls-set-the-tone-for-the-fomc",
+      "slot_sugerido": "tarde",
+      "surface": "POST",
+      "escolha": null,
+      "porque": "sem escolha registrada até o fecho 21:30"
+    },
+    {
+      "code": "C1",
+      "reporter": "gleison",
+      "origem": "https://x.com/BasmerW3/status/2128052964405157969",
+      "slot_sugerido": "comunidade_1200",
+      "surface": "REPLY",
+      "escolha": null,
+      "porque": "sem escolha registrada até o fecho 21:30"
+    },
+    {
+      "code": "C2",
+      "reporter": "gleison",
+      "origem": "https://x.com/mfoo2/status/2127963478979985492",
+      "slot_sugerido": "comunidade_1200",
+      "surface": "REPLY",
+      "escolha": null,
+      "porque": "sem escolha registrada até o fecho 21:30"
     }
   ],
   "style_rules": {
-    "herdadas": "ver days/2026-12-01.json; nunca citar outra DEX por nome; não repetir links de 01/12; só números com fonte e horário UTC"
+    "herdadas": "ver days/2026-12-01.json; nunca citar outra DEX por nome; não repetir links de 01/12; só números com fonte e horário UTC",
+    "atualizacao_02_12": "wANTx só entra como 'listado', nunca como 'liquidez' ou 'negociando' (pool TVL $30.14 parada há 12 dias); November Wrapped usa o número oficial da API (US$ 43.208.764) e não ~42M."
   },
   "quality_feedback": [],
   "reporter_tips": [
@@ -79,26 +173,114 @@
       "surface": "ALERTA",
       "url": "https://x.com/Fluxion_network/status/2127962412498207226",
       "resumo": "Post no ar em 02/12 03:05 UTC cita ~42M em novembro vs 43.2M da API"
+    },
+    {
+      "reporter": "bruno",
+      "ronda": "10:30/11:30 (13:40 UTC)",
+      "surface": "POST",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "resumo": "Audiência no Senado dos EUA 03/12 10:00 AM com Jensen Huang (NVDA) como única testemunha"
+    },
+    {
+      "reporter": "bruno",
+      "ronda": "10:30/11:30 (13:40 UTC)",
+      "surface": "POST",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "resumo": "S-1 da Anthropic (ANT) vs pool wANTx parada na Fluxion (TVL $30.14)"
+    },
+    {
+      "reporter": "mathias",
+      "ronda": "11:30 (13:41 UTC)",
+      "surface": "POST",
+      "url": "https://www.reuters.com/legal/government/okxice-launch-24-7-trading-tokenized-us-securities-2026-11-11/",
+      "resumo": "67 empresas pediram para ficar fora do venue OKX+ICE (abriu com 6 tickers)"
+    },
+    {
+      "reporter": "mathias",
+      "ronda": "11:30 (13:41 UTC)",
+      "surface": "POST",
+      "url": "https://xstocks.fi/us/news/the-fed-looks-past-the-equity-correction-as-payrolls-set-the-tone-for-the-fomc",
+      "resumo": "Volume semanal xStocks +4,6% com NVDAx e -31% sem NVDAx"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "12:00 (15:04 UTC)",
+      "surface": "REPLY",
+      "url": "https://x.com/BasmerW3/status/2128052964405157969",
+      "resumo": "Post orgânico 'Piece 8: Trading Infrastructure' citando Fluxion no desafio da Mantle"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "12:00 (15:04 UTC)",
+      "surface": "REPLY",
+      "url": "https://x.com/mfoo2/status/2127963478979985492",
+      "resumo": "Pergunta direta 'wen next listing?' (never-list: sem data/ativo/promessa)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "12:00 (15:04 UTC)",
+      "surface": "POST",
+      "url": "https://x.com/Mantle_Official/status/2128119537967173996",
+      "resumo": "Mantle $308M em RWA (+35% no mês), liderado por xStocks 20x"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00 (18:03 UTC)",
+      "surface": "POST",
+      "url": "https://x.com/xStocksFi/status/2128172570788896958",
+      "resumo": "xStocks anuncia $6B de volume total na Raydium (gancho de contraste com liquidez nativa na Mantle)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00 (18:03 UTC)",
+      "surface": "POST",
+      "url": "https://x.com/Mantle_Official/status/2128173109916430352",
+      "resumo": "RIFT (@RIFTHQ) ao vivo na Mantle — rota cross-chain direta sem taxas extras"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00 (18:03 UTC)",
+      "surface": "POST",
+      "url": "https://x.com/xStocksFi/status/2128139135877792225",
+      "resumo": "xStocks expansão para mercados europeus (126 likes; mídia a conferir)"
     }
   ],
   "discarded_tips": [
     {
       "url": "https://www.bybit.com/en/bybit-anniversary-pieces-of-8",
       "motivo": "Sem novo post da Bybit ou Mantle em 02/12 até 12:55 UTC; usado só como ângulo de post próprio sobre prêmios em ações tokenizadas sem alegar parceria."
+    },
+    {
+      "url": "https://finance.yahoo.com (agregador)",
+      "motivo": "Preços de fechamento, dividendo NVDA e lockup ANT sem fonte primária ou release oficial (lacuna declarada pelo Bruno)."
+    },
+    {
+      "url": "https://x.com/grovedotfinance (15:41 UTC)",
+      "motivo": "Repetição da campanha Grove Rewards Bonus de 24/11, sem fato novo."
     }
   ],
   "pending": [
-    "Escolhas do @vinicius no card clicável da manhã (P1-P4 + M1)",
-    "BLOQUEADA: Thread November Wrapped aguarda direção nova do @vinicius (e alinhamento ~42M vs 43.2M)"
+    "Escolha de versão da thread November Wrapped (seca vs insider)",
+    "Escolhas de P5-P8 (atualização 11:30) e C1-C2 (comunidade 12:00)",
+    "Entrega da arte M1 pelo Estúdio (#fluxion-x-arts) para publicação",
+    "Handle correto da Kii Chain no SOP (handles atuais devolvem contas antigas)"
   ],
   "held": [],
-  "carryover": [],
+  "carryover": [
+    "Audiência de Jensen Huang (NVDA) no Comitê Bancário do Senado dos EUA em 03/12 10:00 ET (P5)",
+    "Ronda 15:00 do Gleison: xStocks $6B na Raydium, RIFT na Mantle e expansão Europa",
+    "P6 (ANT S-1 vs wANTx), P7 (OKX+ICE 67 opt-outs), P8 (xStocks +4,6% / -31% sem NVDAx) e C1-C2 se não escolhidos hoje"
+  ],
   "lacunas": [
     "COMUNIDADE: sem menções verificadas na ronda 09:00 do Gleison (fica para a varredura das 12:00).",
     "Bruno e Mathias: sem packet entregue até 09:20.",
     "Kii Chain: handles do SOP devolvem conta antiga de outra pessoa; falta @ correto."
   ],
-  "reporter_eod": {},
+  "reporter_eod": {
+    "gleison": "Entregou PACKET 1 (métricas Fluxion 01/12 + Pieces of 8), ronda 09:00, reconferência do ranking fechado + pool wANTx + US$ 10,37M em 6 dias, ronda comunidade 12:00 (C1-C2 + Mantle) e ronda 15:00 (3 packets). Lacuna: handle da Kii Chain no SOP.",
+    "bruno": "Entregou 2 packets às 13:40 UTC (audiência NVDA no Senado + S-1 Anthropic/ANT vs pool wANTx), que viraram P5 e P6. Lacuna: preços/dividendos/lockup de agregadores descartados por falta de fonte primária.",
+    "mathias": "Entregou 2 packets às 13:41 UTC (67 opt-outs no venue OKX+ICE + relatório semanal xStocks +4,6%/-31% sem NVDAx), que viraram P7 e P8. Lacuna: WSJ em paywall e sem sessão logada no X."
+  },
   "page": [],
-  "notes_pt": "Edição da manhã de 02/12/2026 emitida no card clicável com 5 itens (P1-P4 + M1) para slots 09:40-13:00 BRT. Thread November Wrapped marcada como BLOQUEADA aguardando direção nova do @vinicius."
+  "notes_pt": "Fecho de 02/12/2026 mesclado com a edição da manhã. Hadukem escolheu P1=a, P2=b, P3=nenhuma, P4=a (liberado às 13:00 após reconferência do Gleison) e M1=c (aguardando arte no #fluxion-x-arts), além de desbloquear a thread November Wrapped (2 versões entregues às 10:41 com US$ 43.208.764). Às 11:30 entraram P5-P6 (Bruno) e P7-P8 (Mathias), e às 12:07 entraram C1-C2 (comunidade, Gleison), todos pendentes de escolha até 21:30. Page mantida vazia por falta de escolha de código CLARIM para ela."
 }
