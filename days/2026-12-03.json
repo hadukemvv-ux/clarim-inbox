@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "editions": [
+    {
+      "slot": "manha",
+      "time": "09:20",
+      "source": "Gleison Ronda 09:00 (12:05 UTC, 3 packets); Bruno e Mathias sem packet até 09:20; P4 com audiência NVDA no Senado hoje 10:00 AM ET",
+      "items": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "M1"
+      ]
+    }
+  ],
+  "escolhas_log": [
+    {
+      "code": "P1",
+      "reporter": "gleison",
+      "origem": "https://x.com/xStocksFi/status/2128329678633287903",
+      "slot_sugerido": "10:00",
+      "surface": "QUOTE",
+      "escolha": null,
+      "porque": "aguardando escolha do @vinicius"
+    },
+    {
+      "code": "P2",
+      "reporter": "gleison",
+      "origem": "https://x.com/Bybit_Official/status/2128459233154748797",
+      "slot_sugerido": "11:00",
+      "surface": "QUOTE",
+      "escolha": null,
+      "porque": "aguardando escolha do @vinicius"
+    },
+    {
+      "code": "P3",
+      "reporter": "gleison",
+      "origem": "https://x.com/xStocksFi/status/2128193212615647416",
+      "slot_sugerido": "12:00",
+      "surface": "QUOTE",
+      "escolha": null,
+      "porque": "aguardando escolha do @vinicius"
+    },
+    {
+      "code": "P4",
+      "reporter": "bruna",
+      "origem": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "slot_sugerido": "11:30",
+      "surface": "POST",
+      "escolha": null,
+      "porque": "audiência Jensen Huang hoje 10:00 AM ET (15:00 UTC); aguardando escolha do @vinicius"
+    },
+    {
+      "code": "M1",
+      "reporter": "bruna",
+      "origem": "post próprio (meme do gato 3D oficial)",
+      "slot_sugerido": "13:00",
+      "surface": "MEME",
+      "escolha": null,
+      "porque": "aguardando escolha do @vinicius para pautar #fluxion-x-arts"
+    }
+  ],
+  "lacunas": [
+    "COMUNIDADE: aguardando triagem das 12:00 do @gleison",
+    "@Fluxion_network sem post de texto desde 02/12 03:05 UTC (~33h)",
+    "Bruno e Mathias sem packet na janela da manhã até 09:20"
+  ]
+}
