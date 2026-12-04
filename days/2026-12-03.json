@@ -61,9 +61,101 @@
       "porque": "aguardando escolha do @vinicius para pautar #fluxion-x-arts"
     }
   ],
-  "lacunas": [
-    "COMUNIDADE: aguardando triagem das 12:00 do @gleison",
-    "@Fluxion_network sem post de texto desde 02/12 03:05 UTC (~33h)",
-    "Bruno e Mathias sem packet na janela da manhã até 09:20"
-  ]
+  "style_rules": [],
+  "quality_feedback": [],
+  "reporter_tips": [
+    {
+      "reporter": "gleison",
+      "ronda": "09:00",
+      "surface": "QUOTE",
+      "code": "P1",
+      "link": "https://x.com/xStocksFi/status/2128329678633287903",
+      "resumo": "Comunicado pós-quântico das big techs reescrito na voz da xStocks (25.589 likes, 4.290 RT, 3.855 quotes)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "09:00",
+      "surface": "QUOTE",
+      "code": "P2",
+      "link": "https://x.com/Bybit_Official/status/2128459233154748797",
+      "resumo": "Campanha dos 8 anos da Bybit 'Pieces of 8' LIVE (até 1.000.000 USDT)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "09:00",
+      "surface": "QUOTE",
+      "code": "P3",
+      "link": "https://x.com/xStocksFi/status/2128193212615647416",
+      "resumo": "xWrapped 2026 da xStocks"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00",
+      "surface": "QUOTE",
+      "code": null,
+      "link": "https://x.com/SkyEcosystem/status/2128480301286309896",
+      "resumo": "Rune Christensen renunciou ao board da Sky Frontier Foundation (104 likes)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00",
+      "surface": "QUOTE",
+      "code": null,
+      "link": "https://x.com/grovedotfinance/status/2128544001355891176",
+      "resumo": "Grove entra com US$ 5M na aquisição de SKY liderada pela Galaxy (3 likes)"
+    },
+    {
+      "reporter": "gleison",
+      "ronda": "15:00",
+      "surface": "QUOTE",
+      "code": null,
+      "link": "https://x.com/xStocksFi/status/2128470266175246533",
+      "resumo": "xStocks cita 33% market share e 150.000 usuários (lacuna: sem fonte nem universo do 33%)"
+    }
+  ],
+  "discarded_tips": [
+    {
+      "reporter": "gleison",
+      "link": "https://x.com/Mantle_Official",
+      "motivo": "2 posts em 03/12 (post-quantum security 49 likes e citação joshuacheong 41 likes) sem número novo de RWA; preteridos na ronda 15:00"
+    },
+    {
+      "reporter": "gleison",
+      "link": "https://x.com/Bybit_Official",
+      "motivo": "Posts de Proof of Talk Abu Dhabi, Bybit AI e BTC na mínima de 2 anos sem relação com Fluxion/Mantle RWA"
+    }
+  ],
+  "pending": [
+    "Card da manhã (P1–P4, M1) aguardando escolha do @vinicius",
+    "Decisão do @vinicius sobre o posto/brief do @mathias (manter, mudar brief ou cortar)",
+    "Handle oficial da Kii Chain no SOP (@KiiChain aponta para conta pessoal de 2021)"
+  ],
+  "held": [],
+  "carryover": [
+    {
+      "reporter": "gleison",
+      "surface": "QUOTE",
+      "link": "https://x.com/SkyEcosystem/status/2128480301286309896",
+      "motivo": "Saída de Rune Christensen do board da Sky Frontier Foundation (ronda 15:00)"
+    },
+    {
+      "reporter": "gleison",
+      "surface": "QUOTE",
+      "link": "https://x.com/grovedotfinance/status/2128544001355891176",
+      "motivo": "Grove US$ 5M na aquisição de SKY liderada pela Galaxy (ronda 15:00)"
+    },
+    {
+      "reporter": "gleison",
+      "surface": "QUOTE",
+      "link": "https://x.com/xStocksFi/status/2128470266175246533",
+      "motivo": "xStocks 150.000 usuários (só citar 33% share se confirmar fonte)"
+    }
+  ],
+  "reporter_eod": {
+    "gleison": "Entregou rondas 09:00 (3 packets no #fluxion-x) e 15:00 (3 packets no #fluxion-x + clarim/logs/gleison/2026-12-03.md); rondas 12:00 (comunidade) e 18:00 sem entrega registrada.",
+    "bruno": "Sem entrega no dia.",
+    "mathias": "Sem entrega no dia."
+  },
+  "page": null,
+  "notes_pt": "Fechamento de 03/12/2026 (21:30 Fortaleza): preservada a edição da manhã (P1–P4 + M1), todos sem escolha do @vinicius até o fechamento; page mantida vazia por ausência de escolha. @gleison entregou 6 packets (rondas 09:00 e 15:00), com os 3 da tarde levados em carryover. @bruno e @mathias ficaram sem entrega no dia. Lacuna do handle da Kii Chain mantida como pendente."
 }
